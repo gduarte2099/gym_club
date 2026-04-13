@@ -5,21 +5,20 @@ import image3 from "../assets/t-image3.jpg";
 export const testimonialsData = [
   {
     image: image1,
-    review:
-      "I made the right choice by choosing the Fitclub and by choosing the right plan and program I already achieved my ideal body!",
+    review: "Tomé la decisión correcta al elegir Fitclub y al elegir el plan y programa adecuados, ¡ya logré mi cuerpo ideal!",
     name: 'MATHEW HENDRICKSON',
-    status : 'ENTREPRENEUR'
+    status: 'EMPRESARIO'
   },
   {
     image: image2,
-    review: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi ipsam, ab itaque nam perferendis impedit sint ',
+    review: 'El entrenamiento es increíble, los coaches te motivan en cada paso. Llevo 3 meses y ya veo resultados increíbles.',
     name: 'JOHN KEVIN',
-    status: 'COACH'
+    status: 'ENTRENADOR'
   },
   {
-    image : image3,
-    review:' Lorem ipsum dolor sit, amet consectetur adipisicing elit. Minima aspernatur quod voluptatem',
+    image: image3,
+    review: 'Las instalaciones son de primera y el ambiente es muy acogedor. Definitivamente la mejor decisión para mi salud.',
     name: 'FRANKLIN',
-    status: "CUSTOMER"
+    status: "CLIENTE"
   }
 ];
